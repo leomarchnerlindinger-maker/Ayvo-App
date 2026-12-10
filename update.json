@@ -1,0 +1,58 @@
+{
+  "version": "2.8.5",
+  "date": "2026-12-10",
+  "downloadUrl": "https://leomarchnerlindinger-maker.github.io/Ayvo-App/ayvo-2.8.5.html",
+  "changelog": {
+    "added": [
+      "Aktuelle Neuerungen direkt in der App unter Einstellungen → Version & Roadmap sowie beim ersten Öffnen.",
+      "Update-Datei (update.json) für veröffentlichte Versionen mit Download-Link und Changelog.",
+      "Roadmap 2.9.0: Theme-Favoriten, Geräte-Diagnose und Automatisierungs-Testlauf als weitere Vorschläge."
+    ],
+    "changed": [
+      "Vollständiger Versionsverlauf seit 2.0.0, mit aktuellen Versionen zuerst; README und Changelog entsprechen den App-Einträgen.",
+      "Geplante Funktionen werden ausdrücklich als noch nicht verfügbar gekennzeichnet."
+    ],
+    "fixed": [
+      "Update-Suche nutzt bei gehosteten Versionen die Update-Datei der eigenen Website."
+    ]
+  },
+  "nextVersion": "2.9.0",
+  "roadmap": [
+    {
+      "title": "Automatisierungs-Vorschau",
+      "detail": "Testmodus zeigt vor dem Aktivieren, welche Aktionen ausgelöst würden."
+    },
+    {
+      "title": "Energie-Verlauf in kWh",
+      "detail": "Tagesverbrauch je Steckdose und ein Verlaufsgraph statt nur Watt."
+    },
+    {
+      "title": "Ich geh raus: Erinnerung",
+      "detail": "Ayvo erinnert kurz vorher an Mitnehmen und Regenschirm, wenn ein Termin ansteht."
+    },
+    {
+      "title": "Geräteverwaltung & Favoriten",
+      "detail": "Geräte global suchen, nach Raum und Verbindung filtern und mehrere Geräte gemeinsam verwalten."
+    },
+    {
+      "title": "Verbindungsstatus & Akku",
+      "detail": "Simulierte Signalstärke, Akkustand und zuletzt gesehen pro Bluetooth-Gerät; später echte Werte, sofern unterstützt."
+    },
+    {
+      "title": "Privatsphäre & Schlafmodus",
+      "detail": "Eigene Schalter für Mikrofon, Ruhezeiten und sichtbare Hörbereitschaft; klare Trennung zwischen Demo und echten Verbindungen."
+    },
+    {
+      "title": "Theme-Favoriten",
+      "detail": "Eigene Kombinationen aus Glas-Theme und Farbpalette speichern, schnell wechseln und zurücksetzen."
+    },
+    {
+      "title": "Geräte-Diagnose (Demo)",
+      "detail": "Verbindungsabbrüche, Wiederverbinden und Gerätefehler simulieren; nachvollziehbare Statusmeldungen anzeigen."
+    },
+    {
+      "title": "Automatisierungs-Testlauf",
+      "detail": "Testaktionen in einem Protokoll anzeigen, ohne echte Geräte zu steuern."
+    }
+  ]
+}
